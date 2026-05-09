@@ -255,7 +255,7 @@ if(cat.length>0){
   v=(item)=>item;
 }
   useEffect(function () {
-    fetch("https://jbreitenbr73.eu.pythonanywhere.com/quizAPI/questions/")
+    fetch("https://raw.githubusercontent.com/JBreitenbr/glowing-winner/refs/heads/main/src/QuizData/questions.json")
       .then((res) => res.json())
       .then((data) =>dispatch({
           type: "dataReceived",payload:
